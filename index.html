@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="icon" type="image/png" href="./assets/icons/pokeball-icon.png">
+    <link rel="stylesheet" href="styles/standard.css">
+    <link rel="stylesheet" href="styles/colors.css">
+    <link rel="stylesheet" href="styles/overlay.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadPokemon()">
+<div id="global-loading-overlay" class="d_none">
+        <img src="./assets/icons/pokeball-icon.png" alt="Loading">
+        <p>...Loading</p>
+</div>
+<header>
+     <div class="header-inner">
+            <div class="logo">
+                <img src="./assets/icons/pokeball-icon.png" alt="Pokeball" class="logo-icon">
+                <h1>Pokedex</h1>
+            </div>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search Pokemon..." onkeyup="searchPokemon()">
+            </div>
+        </div>
+    </header>
+    
+<main class="content">
+        <div id="pokedex_list" class="d_flex_wrap"></div>
+        <div id="loading-spinner" class="d_none spinner"></div>
+        <button id="load-more" onclick="loadPokemon()">Load More</button>
+</main>
+
+    <footer class="main_footer">
+       <div class="footer_content_row">
+            <span class="footer_copy">© 2026 Pokédex Project</span>
+        </div>
+    </footer>
+
+    <div id="overlay" class="d_none" onclick="closeOverlay()"></div>
+    <script src="./scripts/templates.js"></script>
+    <script src="./script.js"></script>
+   </body>
+</html>
